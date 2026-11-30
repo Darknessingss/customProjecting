@@ -267,7 +267,6 @@ GameObject:
   - component: {fileID: 332723461}
   - component: {fileID: 332723460}
   - component: {fileID: 332723459}
-  - component: {fileID: 332723458}
   - component: {fileID: 332723462}
   m_Layer: 0
   m_Name: JellyRoot
@@ -276,33 +275,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!54 &332723458
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 332723456}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 0
 --- !u!33 &332723459
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -394,7 +366,7 @@ MonoBehaviour:
   boneLeft: {fileID: 1314827925}
   boneRight: {fileID: 1389066140}
   springStiffness: 5
-  springDamper: 1
+  springDamper: 0.8
 --- !u!1 &413427692
 GameObject:
   m_ObjectHideFlags: 0
